@@ -1,5 +1,6 @@
 {
-  "request_id": "check-equipment-comparison-fixed3-20261129",
-  "mode": "operate",
-  "source_ref": "414f80001eb40ca5d2cd1db4fabfe3e6676be16e"
+  "request_id": "deploy-equipment-comparison-20261129",
+  "mode": "deploy",
+  "source_ref": "00c75ab0372427440ba4db4e8e82bf3027ff920a",
+  "deploy_scope": "private"
 }
