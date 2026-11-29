@@ -1,6 +1,6 @@
 {
-  "request_id": "mastery-weapon-display-20261129",
+  "request_id": "mastery-weapon-display-retry-20261129",
   "mode": "deploy",
-  "source_ref": "develop",
+  "source_ref": "eebc372d529f191009441eda27b31ab231fe7e97",
   "deploy_scope": "private"
 }
