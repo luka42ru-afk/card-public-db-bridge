@@ -1,5 +1,6 @@
 {
-  "request_id": "verify-blacksmith-after-20261129-1545",
-  "mode": "operate",
-  "source_ref": "fb972ec0c2fb926e1d99f5879fd8ef47034d3062"
+  "request_id": "deploy-shield-tier-first-20261129",
+  "mode": "deploy",
+  "source_ref": "develop",
+  "deploy_scope": "private"
 }
