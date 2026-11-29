@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-equipped-masteries-random-armor-20261129",
-  "mode": "deploy",
-  "source_ref": "2c6086765587cd17506020fb5fb6981e7383c85e",
-  "deploy_scope": "private"
+  "request_id": "verify-equipped-masteries-random-armor-20261129",
+  "mode": "operate",
+  "source_ref": "2c6086765587cd17506020fb5fb6981e7383c85e"
 }
