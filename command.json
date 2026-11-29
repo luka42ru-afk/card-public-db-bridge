@@ -1,5 +1,5 @@
 {
-  "request_id": "verify-artifact-runtime-20261130",
+  "request_id": "inspect-artifact-runtime-baseline-20261130",
   "mode": "operate",
-  "source_ref": "e68348a6da136b922a8872e98c660e2174c4777c"
+  "source_ref": "553360a090f90093b55b81a0ac798bcdbddbe923"
 }
