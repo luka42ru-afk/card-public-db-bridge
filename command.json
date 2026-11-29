@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-equipment-mastery-20261129-1",
-  "mode": "deploy",
-  "source_ref": "develop",
-  "deploy_scope": "private"
+  "request_id": "inspect-equipment-mastery-20261129",
+  "mode": "operate",
+  "source_ref": "3914b287a18e6b89b56aae56983470faa044b4aa"
 }
