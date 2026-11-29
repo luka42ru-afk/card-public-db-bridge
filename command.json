@@ -1,5 +1,5 @@
 {
-  "request_id": "artifact-read-only-safe-20261130",
+  "request_id": "inspect-artifact-dedup-standalone-20261130",
   "mode": "operate",
-  "source_ref": "fda45f4dc1b3050275a0da6f9058d54b2b8926ff"
+  "source_ref": "17a30d65581fea1c9cbee05c9d5ba1bff87b6eef"
 }
