@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-armor-names-v128-20261129",
-  "mode": "deploy",
-  "source_ref": "c471cd204a32b617e0827c9f41b3783fcec06e04",
-  "deploy_scope": "private"
+  "request_id": "apply-armor-names-v128-20261129",
+  "mode": "operate",
+  "source_ref": "382909bce93c0c8de6e4904e2d198b131d870985"
 }
