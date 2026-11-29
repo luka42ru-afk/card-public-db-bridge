@@ -1,5 +1,6 @@
 {
-  "request_id": "inspect-legendary-orange-color-v130-20261129",
-  "mode": "operate",
-  "source_ref": "f60ef18ddd1ef36f7d4c2cedf3782820dc133f7b"
+  "request_id": "deploy-legendary-orange-color-v130-20261129",
+  "mode": "deploy",
+  "source_ref": "510529543d0e31c5bcc8b8f492eb38860c4f09e5",
+  "deploy_scope": "private"
 }
