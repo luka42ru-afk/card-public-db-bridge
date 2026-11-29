@@ -1,5 +1,5 @@
 {
-  "request_id": "verify-flat-passive-deployment-after-failed-apply-20261130",
+  "request_id": "apply-flat-mastery-helper-isolated-20261130",
   "mode": "operate",
-  "source_ref": "b3270e01efe4f563cabfc490cca031e8c7c9bf13"
+  "source_ref": "bba2a288b4c5b7cd92c899080763a2989c19cfaf"
 }
