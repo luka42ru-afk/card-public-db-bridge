@@ -1,5 +1,6 @@
 {
-  "request_id": "check-constellation-independent-stars-20261129",
-  "mode": "operate",
-  "source_ref": "1259c73ca436bcb47b066e27697a8d3088355fb4"
+  "request_id": "deploy-constellation-independent-stars-20261129",
+  "mode": "deploy",
+  "source_ref": "0aa220d7a2acc77257a8bba598802e25f7810abc",
+  "deploy_scope": "private"
 }
