@@ -1,5 +1,6 @@
 {
-  "request_id": "verify-sword-shield-role-20261129",
-  "mode": "operate",
-  "source_ref": "8ffe81ac3ce6d33f0dd37d9b95d81d0e73d8757b"
+  "request_id": "deploy-equipment-mastery-20261129-1",
+  "mode": "deploy",
+  "source_ref": "develop",
+  "deploy_scope": "private"
 }
