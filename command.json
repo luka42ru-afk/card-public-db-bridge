@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-equipment-passive-neutral-color-20261129",
-  "mode": "deploy",
-  "source_ref": "b87291e2626cca12f1f26d06be5c8e442b7143f7",
-  "deploy_scope": "private"
+  "request_id": "check-equipment-armor-names-v128-20261129",
+  "mode": "operate",
+  "source_ref": "29728aa7b208b0be5517170dce0babcf25d6b092"
 }
