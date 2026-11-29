@@ -1,5 +1,6 @@
 {
-  "request_id": "verify-update-1795940647604",
-  "mode": "operate",
-  "source_ref": "2ae87001f4c4c35e775c1ed10c895ba69c4f47cd"
+  "request_id": "deploy-blacksmith-balance-20261129-1531",
+  "mode": "deploy",
+  "source_ref": "develop",
+  "deploy_scope": "private"
 }
