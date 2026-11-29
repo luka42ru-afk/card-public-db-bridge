@@ -1,5 +1,5 @@
 {
-  "request_id": "simulate-artifact-dedup-standalone-20261130",
+  "request_id": "apply-artifact-dedup-standalone-20261130",
   "mode": "operate",
-  "source_ref": "1f00e70e32d851c16c06923ea437d5e4c40d2606"
+  "source_ref": "24d25dc368215a2da28b91987f50b129aba9892d"
 }
