@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-universal-artifact-ownership-20261130",
-  "mode": "deploy",
-  "deploy_scope": "private",
-  "source_ref": "db93b408c918755af381ef55d7682801826eecb5"
+  "request_id": "verify-artifact-runtime-20261130",
+  "mode": "operate",
+  "source_ref": "e68348a6da136b922a8872e98c660e2174c4777c"
 }
