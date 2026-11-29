@@ -1,5 +1,6 @@
 {
-  "request_id": "validate-update-1795938055116",
-  "mode": "operate",
-  "source_ref": "e4450d9c3a76b87a373da2f0fc2fb30c0880df44"
+  "request_id": "deploy-update-1795938160253",
+  "mode": "deploy",
+  "source_ref": "develop",
+  "deploy_scope": "private"
 }
