@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-equipment-unsigned-passive-20261129",
-  "mode": "deploy",
-  "source_ref": "ddd28b5d474e65b9e1a2b3639acbeaf7f6b49538",
-  "deploy_scope": "private"
+  "request_id": "check-magnetite-single-best-tier-20261129",
+  "mode": "operate",
+  "source_ref": "d8b9ec1775fb0cfdfed62176be59ed30eaf5f5c1"
 }
