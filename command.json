@@ -1,5 +1,5 @@
 {
-  "request_id": "retry-inspect-luka-artifact-recovery-20261130",
+  "request_id": "inspect-empty-artifact-runtime-restore-v2-20261130",
   "mode": "operate",
-  "source_ref": "5289d52c4b24255b8993ca8d39842fa5b52b4cc6"
+  "source_ref": "99efcfa0bd60a1cc07bbfd6e8b0d2ed159888419"
 }
