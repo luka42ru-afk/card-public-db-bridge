@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-update-1795940441099",
-  "mode": "deploy",
-  "source_ref": "develop",
-  "deploy_scope": "private"
+  "request_id": "verify-update-1795940501657",
+  "mode": "operate",
+  "source_ref": "2ae87001f4c4c35e775c1ed10c895ba69c4f47cd"
 }
