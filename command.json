@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-magnetite-single-best-tier-20261129",
-  "mode": "deploy",
-  "source_ref": "718d1a15cb94468b6e3510ce894ee41443a50bc8",
-  "deploy_scope": "private"
+  "request_id": "apply-magnetite-single-best-tier-v129-20261129",
+  "mode": "operate",
+  "source_ref": "be0e291eebea4c121be32fb7cdf535b0604035c9"
 }
