@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-mastery-progress-v125-20261129",
-  "mode": "deploy",
-  "source_ref": "3f4a49c974bebb543edf5b28d76fff57e2f4f530",
-  "deploy_scope": "private"
+  "request_id": "apply-mastery-progress-v125-20261129",
+  "mode": "operate",
+  "source_ref": "e149452add92a3b72b864aaa232007c2878fb9bb"
 }
