@@ -1,5 +1,6 @@
 {
-  "request_id": "inspect-armor-passives-v127-20261129",
-  "mode": "operate",
-  "source_ref": "ccc759a32bc83e623e321f76875a1b6e4a65937a"
+  "request_id": "deploy-armor-passives-v127-20261129",
+  "mode": "deploy",
+  "source_ref": "aa8c3245cab60d163e89aae1cddce9895fcece32",
+  "deploy_scope": "private"
 }
