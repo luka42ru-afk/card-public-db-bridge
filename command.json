@@ -1,5 +1,6 @@
 {
-  "request_id": "inspect-artifact-duplicates-20261130",
-  "mode": "operate",
-  "source_ref": "fda45f4dc1b3050275a0da6f9058d54b2b8926ff"
+  "request_id": "deploy-universal-artifact-ownership-20261130",
+  "mode": "deploy",
+  "deploy_scope": "private",
+  "source_ref": "db93b408c918755af381ef55d7682801826eecb5"
 }
