@@ -1,5 +1,6 @@
 {
-  "request_id": "check-equipment-passive-neutral-color-20261129",
-  "mode": "operate",
-  "source_ref": "f0fb575707743969de69efa95b2c7a47d1f04a62"
+  "request_id": "deploy-equipment-passive-neutral-color-20261129",
+  "mode": "deploy",
+  "source_ref": "b87291e2626cca12f1f26d06be5c8e442b7143f7",
+  "deploy_scope": "private"
 }
