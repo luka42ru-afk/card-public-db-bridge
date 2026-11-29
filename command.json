@@ -1,5 +1,6 @@
 {
-  "request_id": "inspect-explorer-starters-v126-20261129",
-  "mode": "operate",
-  "source_ref": "31bf6a887fc1097a2254ec3159aab36e41f0b3d0"
+  "request_id": "deploy-explorer-starters-v126-helper-20261129",
+  "mode": "deploy",
+  "source_ref": "31bf6a887fc1097a2254ec3159aab36e41f0b3d0",
+  "deploy_scope": "private"
 }
