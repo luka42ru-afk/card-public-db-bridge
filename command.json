@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-rarity-v124-helper-20261129",
-  "mode": "deploy",
-  "source_ref": "fbc3924e30d9777b439541736d0659ff5a291a90",
-  "deploy_scope": "private"
+  "request_id": "apply-rarity-v124-20261129",
+  "mode": "operate",
+  "source_ref": "b8876ef23ab9291310f2dd60d632abc1fc01accb"
 }
