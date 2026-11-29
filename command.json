@@ -1,5 +1,6 @@
 {
-  "request_id": "inspect-armor-titles-v128-sqlfixed-20261129",
-  "mode": "operate",
-  "source_ref": "ffb1459c300d979998ca740b70683c770c5c41d1"
+  "request_id": "deploy-armor-names-v128-20261129",
+  "mode": "deploy",
+  "source_ref": "c471cd204a32b617e0827c9f41b3783fcec06e04",
+  "deploy_scope": "private"
 }
