@@ -1,5 +1,6 @@
 {
-  "request_id": "validate-training-dummy-20261130-v1",
-  "mode": "operate",
-  "source_ref": "6e463e1c0f511ecafeb7e89a47ec7a437bff041d"
+  "request_id": "deploy-craft-training-dummy-runtime-20261130",
+  "mode": "deploy",
+  "deploy_scope": "private",
+  "source_ref": "db81731a6a53d6bfdb839e06f465d9a02529c227"
 }
