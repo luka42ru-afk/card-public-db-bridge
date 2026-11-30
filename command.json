@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-craft-training-dummy-runtime-20261130",
-  "mode": "deploy",
-  "deploy_scope": "private",
+  "request_id": "inspect-craft-training-dummy-live-20261130",
+  "mode": "operate",
   "source_ref": "db81731a6a53d6bfdb839e06f465d9a02529c227"
 }
