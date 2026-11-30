@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-training-dummy-unique-key-20261130",
-  "mode": "deploy",
-  "deploy_scope": "private",
-  "source_ref": "36912974b0842cc6a634050f15d4d39bc6a03674"
+  "request_id": "apply-training-dummy-unique-key-20261130",
+  "mode": "operate",
+  "source_ref": "c3e8fadb7fa489b093fe7746a77541a1f7edcbe3"
 }
