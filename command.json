@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-damage-reduction-scoped-20261130-v3",
-  "mode": "deploy",
-  "deploy_scope": "private",
-  "source_ref": "a50da0c8392711850c3b28e15262648419703e18"
+  "request_id": "validate-training-dummy-20261130-v1",
+  "mode": "operate",
+  "source_ref": "6e463e1c0f511ecafeb7e89a47ec7a437bff041d"
 }
