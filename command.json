@@ -1,5 +1,6 @@
 {
-  "request_id": "deploy-damage-reduction-top-level-20261130-v2",
+  "request_id": "deploy-damage-reduction-scoped-20261130-v3",
   "mode": "deploy",
+  "deploy_scope": "private",
   "source_ref": "a50da0c8392711850c3b28e15262648419703e18"
 }
