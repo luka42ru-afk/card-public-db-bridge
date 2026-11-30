@@ -1,5 +1,5 @@
 {
-  "request_id": "verify-shield-item-sources-live-20261130",
-  "mode": "operate",
-  "source_ref": "99921e8fbceba40f9e90498302308e152a929024"
+  "request_id": "deploy-shield-breakdown-visible-20261130-v2",
+  "mode": "deploy",
+  "source_ref": "dee7615ff5ba766376316450bf55e68fbea57b0e"
 }
