@@ -1,5 +1,6 @@
 {
-  "request_id": "validate-training-dummy-mechanic-hotfix-20261130",
-  "mode": "operate",
+  "request_id": "deploy-fix-training-dummy-hit-20261130",
+  "mode": "deploy",
+  "deploy_scope": "private",
   "source_ref": "b4f14581a188dd25eeab3c2ad73eeca1b4b822ca"
 }
