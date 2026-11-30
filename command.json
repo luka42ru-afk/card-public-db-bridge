@@ -1,6 +1,5 @@
 {
-  "request_id": "deploy-fix-training-dummy-hit-20261130",
-  "mode": "deploy",
-  "deploy_scope": "private",
-  "source_ref": "b4f14581a188dd25eeab3c2ad73eeca1b4b822ca"
+  "request_id": "verify-fix-training-dummy-hit-live-20261130",
+  "mode": "operate",
+  "source_ref": "33857eb89a7721b028e4dd336c49540fb8b9e3cb"
 }
