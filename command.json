@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-friends3-readonly-db-diagnostics",
+  "request_id": "pets-friends3-live-db-readonly",
   "mode": "operate",
-  "source_ref": "b50a9dd0bb078ce5dbbc27df4e99d7694f63fb61"
+  "source_ref": "3c1c15b81c75c2429fc51546278b62167b6bc98e"
 }
