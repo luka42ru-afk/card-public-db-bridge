@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-card-grid-map-check-after-timeout",
+  "request_id": "pets-card-grid-map-apply-retry",
   "mode": "operate",
-  "source_ref": "7a35d478875a9d5b77a8337a215093d9d1722ceb"
+  "source_ref": "0de79c9099a28c682a48fcc7d02a7e4046fe093f"
 }
