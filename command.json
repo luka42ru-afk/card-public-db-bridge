@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-friends3-inspect-db-config-20261201",
+  "request_id": "pets-friends3-readonly-db-diagnostics",
   "mode": "operate",
-  "source_ref": "98c885118d5403ccd985b4965ffdfda05b629469"
+  "source_ref": "b50a9dd0bb078ce5dbbc27df4e99d7694f63fb61"
 }
