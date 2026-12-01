@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-hex-up-only-v10-readback",
+  "request_id": "pets-hex-up-only-v10-retry",
   "mode": "operate",
-  "source_ref": "8d4bc82798b4f1b37ffc896030cc94e70207715f"
+  "source_ref": "5a05b01e31d1739d8f6b4a442033b0ea50af3a60"
 }
