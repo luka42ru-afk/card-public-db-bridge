@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-autowalk-verify",
+  "request_id": "pets-autowalk-verify-readonly",
   "mode": "operate",
-  "source_ref": "afbece3ca7627138aa8c56ef68106da8395c3a2a"
+  "source_ref": "eed7198217efb09bc04dad02a971712dfe9674e7"
 }
