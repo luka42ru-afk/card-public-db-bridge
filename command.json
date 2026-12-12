@@ -1,7 +1,8 @@
 {
-  "request_id": "inspect-20261212-pets-soft-persistent-fog",
-  "mode": "inspect_ftp",
-  "inspect_path": "pets-only",
-  "recursive": false,
-  "max_items": 500
+  "request_id": "deploy-20261212-pets-fog-editor-parity",
+  "mode": "deploy",
+  "source_ref": "8c1269586709797f6ac9a2673cd637a9bfcfd59a",
+  "deploy_paths": [
+    "pets-only/petsModEditor.php"
+  ]
 }
