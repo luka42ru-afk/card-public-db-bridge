@@ -1,5 +1,5 @@
 {
-  "request_id": "operate-20261212-earth-spherical-grid-release-r50",
+  "request_id": "operate-20261212-earth-grid-rollback-test-r51",
   "mode": "operate",
-  "source_ref": "5c22fffea9ad4b20e21291a7bec2754e38339e1e"
+  "source_ref": "95f9386f92e16c318fb02cdcf3dee3c349d623eb"
 }
