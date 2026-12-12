@@ -1,5 +1,8 @@
 {
-  "request_id": "operate-20261212-fog-hotfix-verify-relative",
-  "mode": "operate",
-  "source_ref": "d39421c38268a5e53d8c62e78feb5079835373a0"
+  "request_id": "deploy-20261212-pets-soft-persistent-fog",
+  "mode": "deploy",
+  "source_ref": "db5dcd4c92c5e021e698c6f4c9e353cafbe07838",
+  "deploy_paths": [
+    "pets-only/petsModEditor.php"
+  ]
 }
