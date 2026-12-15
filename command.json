@@ -1,5 +1,5 @@
 {
-  "request_id": "operate-20261215-event-projection-sync",
+  "request_id": "operate-20261215-event-projection-sync-retry2",
   "mode": "operate",
-  "source_ref": "148dc3ac12825deb53e8e137389ad32434a8df54"
+  "source_ref": "e4700abeddeeaa8e78a329b66762d332dfdec08e"
 }
