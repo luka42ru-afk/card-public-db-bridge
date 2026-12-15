@@ -1,5 +1,5 @@
 {
-  "request_id": "operate-20261215-karmin-event-state-migration-retry3",
+  "request_id": "operate-20261215-karmin-event-state-migration-final-verify",
   "mode": "operate",
-  "source_ref": "3a49d4cc3b534669949bd74e51e29b832d157f77"
+  "source_ref": "fc5e2165be54bb6348f397729120c704c9b9d2ae"
 }
