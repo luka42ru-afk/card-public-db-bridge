@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-20261217-klin-protected-apply-db-retry-2",
+  "request_id": "pets-20261217-klin-readonly-after-release",
   "mode": "operate",
-  "source_ref": "770f24afec90060df55a99bd36a6f239c340fcb2"
+  "source_ref": "bad41eda90df03020338d8f99931229f535dd875"
 }
