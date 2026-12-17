@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-20261217-editor-release-baseline",
+  "request_id": "pets-20261217-editor-release-preflight-retry",
   "mode": "operate",
-  "source_ref": "ad762eeb0d687f44702aec5e68d09ba863d1c2e9"
+  "source_ref": "f0292bbb7170d48b208635989cd47734a908a2ad"
 }
