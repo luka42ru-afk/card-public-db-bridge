@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-20261217-karmin-cpu-direct-render-release",
+  "request_id": "pets-20261217-karmin-cpu-direct-render-release-retry",
   "mode": "operate",
-  "source_ref": "bc352e9f51b75ba546e2b8b998aca2cf6cdc3064"
+  "source_ref": "17809934ebb408ada0773eb3a4d5576ba86dd6cc"
 }
