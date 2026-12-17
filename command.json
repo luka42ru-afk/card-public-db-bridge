@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-20261217-karmin-dpr-template-release",
+  "request_id": "pets-20261217-karmin-dpr-template-release-retry",
   "mode": "operate",
-  "source_ref": "9fe7f6b1d132734b4a467481d509b85741277eb3"
+  "source_ref": "0d8d59744b5ebab3dc105833f97092d98d1dd978"
 }
