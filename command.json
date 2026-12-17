@@ -1,5 +1,5 @@
 {
-  "request_id": "pets-20261218-karmin-landing-perf-readonly",
+  "request_id": "pets-20261218-karmin-render-cache-apply",
   "mode": "operate",
-  "source_ref": "5fd22a4e77183be675d7c7016feba32e625e58e4"
+  "source_ref": "5133a1e85acb5cce464fe7a01e2ec7328a8ea308"
 }
